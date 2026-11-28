@@ -1,0 +1,20 @@
+# Enonce du TP (support de cours ESILV, non redistribue)
+*.pdf
+
+# Brouillons / copies de travail
+Mini project copy.ipynb
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+CLAUDE.md
